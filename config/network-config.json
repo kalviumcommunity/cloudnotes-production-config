@@ -1,0 +1,6 @@
+{
+  "network": "cloudnotes-vpc",
+  "subnet": "cloudnotes-subnet",
+  "region": "asia-south1",
+  "ipCidrRange": "10.10.0.0/24"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "cloudnotes-vm",
+  "machineType": "e2-micro",
+  "network": "cloudnotes-vpc",
+  "subnet": "wrong-subnet",
+  "applicationPort": 8080
+}

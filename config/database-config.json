@@ -1,0 +1,7 @@
+{
+  "engine": "postgres",
+  "instance": "cloudnotes-db",
+  "database": "cloudnotes",
+  "host": "cloudnotes-db.internal",
+  "credentialsSource": "environment"
+}

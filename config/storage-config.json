@@ -1,0 +1,8 @@
+{
+  "bucket": "cloudnotes-assets",
+  "location": "asia-south1",
+  "lifecycle": {
+    "enabled": true,
+    "deleteAfterDays": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "cloudnotes-production-config",
+  "version": "1.0.0",
+  "description": "CloudNotes Module 2 practical assignment - simulated cloud configuration repair (local, no GCP required).",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js",
+    "validate": "node scripts/validate-all.js",
+    "validate:vm": "node scripts/validate-vm.js",
+    "validate:network": "node scripts/validate-network.js",
+    "validate:firewall": "node scripts/validate-firewall.js",
+    "validate:storage": "node scripts/validate-storage.js",
+    "validate:database": "node scripts/validate-database.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
