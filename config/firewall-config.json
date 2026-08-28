@@ -2,7 +2,7 @@
   "name": "cloudnotes-allow-web",
   "target": "cloudnotes-vm",
   "protocol": "tcp",
-  "port": 8081,
+  "port": 8080,
   "source": "0.0.0.0/0",
   "ssh": {
     "port": 22,
