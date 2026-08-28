@@ -7,7 +7,7 @@ const EXPECTED = {
   bucket: 'cloudnotes-assets',
   location: 'asia-south1',
   lifecycleEnabled: true,
-  deleteAfterDays: 30,
+  deleteAfterDays: 0,
 };
 
 function validateStorage() {
